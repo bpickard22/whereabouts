@@ -17,3 +17,8 @@ bin/
 /github.com/
 
 .idea/
+
+#Claude AI files and directories
+CLAUDE.local.md
+.claude/
+
